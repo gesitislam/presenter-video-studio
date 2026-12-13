@@ -6,7 +6,7 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "compositions": "remotion compositions src/index.ts",
-    "render": "remotion render src/index.ts PresenterIntro out/presenter-intro.mp4"
+    "render": "remotion render src/index.ts UnderseaCablePilot out/undersea-cable-pilot.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
