@@ -1,44 +1,46 @@
 # Presenter Video Studio
 
-Cloud-based video production workspace built with [Remotion](https://www.remotion.dev/).
+Cloud-based presenter-led explainer video production workspace built with [Remotion](https://www.remotion.dev/).
 
-## First prototype
+## Current pilot
 
-- Composition: `PresenterIntro`
-- Format: vertical 1080 × 1920
+- Composition: `UnderseaCablePilot`
+- Topic: Internet dunia dan kabel bawah laut
+- Presenter: user's adult male presenter asset
+- Visual language: cinematic 3D-inspired globe + 2D editorial cable routes and labels
+- Format: vertical 1080 × 1920 (9:16)
 - Frame rate: 30 fps
-- Duration: 5 seconds
+- Duration: 10 seconds
 - Rendering: GitHub Actions (cloud)
 
-The current presenter illustration is a temporary placeholder. Replace it with the approved character artwork before producing the final presenter videos.
+The pilot is a visual-direction test, not the final 2:29 edit. Its timing, presenter crop, and visual layout will be refined after review and audio synchronization.
 
-## Run locally
+## Preview locally
 
 ```bash
 npm install
 npm run studio
-npm run render
 ```
+
+Choose `UnderseaCablePilot` in Remotion Studio.
 
 ## Render in the cloud
 
 1. Open the **Actions** tab in this repository.
 2. Select **Render Presenter Video**.
 3. Tap **Run workflow**.
-4. When the run finishes, open its summary and download the `presenter-intro` artifact.
+4. When the run finishes, open its summary and download the `undersea-cable-pilot` artifact.
 
-The workflow renders `out/presenter-intro.mp4` and keeps the artifact for 7 days.
+The workflow renders `out/undersea-cable-pilot.mp4` and keeps the artifact for 7 days.
 
 ## Asset folders
 
-- `public/character/`: approved presenter artwork and character views.
+- `public/character/male-presenter/`: adult male presenter model sheet.
+- `public/character/female-presenter/`: little-girl presenter model sheet.
 - `public/backgrounds/`: scene backgrounds.
 - `public/audio/`: narration, music, and sound effects.
 - `public/props/`: reusable visual props.
 
-## Next production steps
+## Production rules
 
-1. Add the approved presenter character assets.
-2. Build reusable scene, expression, and motion components.
-3. Add narration, captions, and scene timing.
-4. Expand the workflow to accept production-specific settings.
+Read [docs/VIDEO_CONCEPT_RULES.md](docs/VIDEO_CONCEPT_RULES.md) before creating new videos. Use exactly one user-owned presenter asset per video, and treat reference videos as inspiration for the explainer presentation concept only.
