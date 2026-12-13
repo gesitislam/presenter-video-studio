@@ -18,17 +18,21 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
       - name: Install dependencies
         run: npm install
 
-      - name: Render MP4
+      - name: List Remotion compositions
+        run: npm run compositions
+
+      - name: Render pilot scene
         run: npm run render
 
       - name: Upload rendered video
         uses: actions/upload-artifact@v4
         with:
-          name: presenter-intro
-          path: out/presenter-intro.mp4
+          name: undersea-cable-pilot
+          path: out/undersea-cable-pilot.mp4
           if-no-files-found: error
           retention-days: 7
