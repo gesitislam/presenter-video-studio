@@ -1,6 +1,6 @@
 # Female Presenter
 
-Karakter presenter perempuan bergaya animasi 3D yang digunakan sebagai aset presenter alternatif dalam Presenter Video Studio.
+Karakter presenter perempuan bergaya animasi 3D untuk digunakan sebagai aset presenter di Presenter Video Studio.
 
 ## Referensi karakter
 
@@ -8,6 +8,9 @@ Canva: https://canva.link/mfx4lfvvvo5y8yj
 
 ## File aset
 
-Unggah file PNG model sheet karakter ke folder ini. Nama file yang disarankan: `model-sheet.png`.
+- File: `model-sheet.png`
+- Format: PNG
+- Resolusi: 1700 × 944 piksel
+- Status: file tersedia di repository
 
-File gambar akan digunakan sebagai referensi visual karakter perempuan untuk produksi video.
+Gambar ini merupakan model sheet/referensi visual karakter perempuan.
