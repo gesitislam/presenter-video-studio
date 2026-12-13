@@ -6,18 +6,18 @@
       "assetFile": "female-presenter/model-sheet.png",
       "source": "https://www.canva.com/M/MAHdirwv83A",
       "canvaMediaId": "MAHdirwv83A",
-      "width": 1680,
+      "width": 1700,
       "height": 944,
-      "status": "source-linked-export-pending"
+      "status": "asset-available"
     },
     "male": {
       "name": "Adult male presenter",
       "assetFile": "male-presenter/model-sheet.png",
       "source": "https://www.canva.com/M/MAHdj8z5LkA",
       "canvaMediaId": "MAHdj8z5LkA",
-      "width": 1680,
+      "width": 1700,
       "height": 944,
-      "status": "source-linked-export-pending"
+      "status": "asset-available"
     }
   }
 }
