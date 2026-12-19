@@ -1,0 +1,3 @@
+[submodule "tools/blender-skills"]
+	path = tools/blender-skills
+	url = https://github.com/arjun988/blender-skills.git
